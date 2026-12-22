@@ -800,6 +800,2626 @@
         "block_uv": false
       },
       {
+        "name": "forehead_growth",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -2,
+              28,
+              -5
+            ],
+            "size": [
+              3,
+              2,
+              1
+            ],
+            "uv": [
+              56,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          3
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "jaw_bone",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              4,
+              26,
+              -2
+            ],
+            "size": [
+              1,
+              3,
+              3
+            ],
+            "uv": [
+              0,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          6
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "ear_infection",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -5,
+              27,
+              -1
+            ],
+            "size": [
+              1,
+              2,
+              2
+            ],
+            "uv": [
+              24,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          4
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "top_lesion",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -1,
+              32,
+              -1
+            ],
+            "size": [
+              2,
+              1,
+              2
+            ],
+            "uv": [
+              56,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          3
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "rib_upper_left",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -3,
+              20,
+              -3
+            ],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "uv": [
+              0,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          2
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "rib_upper_right",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              0,
+              20,
+              -3
+            ],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "uv": [
+              0,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          2
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "rib_lower_left",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -3,
+              17,
+              -3
+            ],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "uv": [
+              0,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          2
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "rib_lower_right",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              0,
+              17,
+              -3
+            ],
+            "size": [
+              3,
+              1,
+              1
+            ],
+            "uv": [
+              0,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          8,
+          2
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "chest_wound",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -1,
+              14,
+              -3
+            ],
+            "size": [
+              2,
+              3,
+              1
+            ],
+            "uv": [
+              24,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          4
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "spine_growth",
+        "author": "Vibe Code",
+        "origin": [
+          0,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            0,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -1,
+              15,
+              2
+            ],
+            "size": [
+              2,
+              6,
+              1
+            ],
+            "uv": [
+              32,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          7
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "right_arm_wound",
+        "author": "Vibe Code",
+        "origin": [
+          -6,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            -6,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -9,
+              17,
+              -1
+            ],
+            "size": [
+              1,
+              3,
+              2
+            ],
+            "uv": [
+              24,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          5
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "right_bone_spike",
+        "author": "Vibe Code",
+        "origin": [
+          -6,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            -6,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -10,
+              20,
+              -1
+            ],
+            "size": [
+              1,
+              2,
+              1
+            ],
+            "uv": [
+              16,
+              16
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          4,
+          3
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "right_sleeve_strip",
+        "author": "Vibe Code",
+        "origin": [
+          -6,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            -6,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -7,
+              12,
+              -3
+            ],
+            "size": [
+              1,
+              3,
+              1
+            ],
+            "uv": [
+              36,
+              16
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          4,
+          4
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "left_arm_wound",
+        "author": "Vibe Code",
+        "origin": [
+          6,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            6,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              8,
+              16,
+              -1
+            ],
+            "size": [
+              1,
+              3,
+              2
+            ],
+            "uv": [
+              24,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          5
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "left_bone_spike",
+        "author": "Vibe Code",
+        "origin": [
+          6,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            6,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              9,
+              19,
+              -1
+            ],
+            "size": [
+              1,
+              2,
+              1
+            ],
+            "uv": [
+              16,
+              16
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          4,
+          3
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "left_sleeve_strip",
+        "author": "Vibe Code",
+        "origin": [
+          6,
+          24,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            6,
+            24,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              6,
+              12,
+              -3
+            ],
+            "size": [
+              1,
+              3,
+              1
+            ],
+            "uv": [
+              52,
+              16
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          4,
+          4
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "right_knee_wound",
+        "author": "Vibe Code",
+        "origin": [
+          -2,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            -2,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -3,
+              4,
+              -3
+            ],
+            "size": [
+              2,
+              2,
+              1
+            ],
+            "uv": [
+              24,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          3
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "right_shin_growth",
+        "author": "Vibe Code",
+        "origin": [
+          -2,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            -2,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              -4,
+              1,
+              2
+            ],
+            "size": [
+              2,
+              3,
+              1
+            ],
+            "uv": [
+              32,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          4
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "left_knee_wound",
+        "author": "Vibe Code",
+        "origin": [
+          2,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            2,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              1,
+              4,
+              -3
+            ],
+            "size": [
+              2,
+              2,
+              1
+            ],
+            "uv": [
+              24,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          3
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
+        "name": "left_shin_growth",
+        "author": "Vibe Code",
+        "origin": [
+          2,
+          12,
+          0
+        ],
+        "rotation": {
+          "origin": [
+            2,
+            12,
+            0
+          ],
+          "axis": "y",
+          "angle": 0
+        },
+        "nut": {
+          "enabled": false
+        },
+        "type": "cube",
+        "children": [],
+        "attachable": false,
+        "locked": false,
+        "uvoffset": [
+          0,
+          0
+        ],
+        "uv_mode": "automatic",
+        "cubes": [
+          {
+            "origin": [
+              2,
+              1,
+              2
+            ],
+            "size": [
+              2,
+              3,
+              1
+            ],
+            "uv": [
+              32,
+              0
+            ],
+            "infinitely_thin": false,
+            "shade": true,
+            "mirror": false,
+            "tracked": false
+          }
+        ],
+        "local_position": [
+          0,
+          0,
+          0
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation_axis": "y",
+        "uv_size": [
+          6,
+          4
+        ],
+        "channel_remap": {},
+        "parent": null,
+        "display": {
+          "viewer": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "first_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "third_person": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "face": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "head": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "item_frame": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "block": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "gui_light": "front",
+          "fixed": {
+            "x_rotation": 0,
+            "y_rotation": 0,
+            "zoom": 1
+          },
+          "show_back_texture": false
+        },
+        "highlight": false,
+        "highlight_color": [
+          0,
+          0,
+          0
+        ],
+        "tintindex": -1,
+        "is_required": false,
+        "debug": {
+          "packet": 0
+        },
+        "block_rotation": "none",
+        "block_uv": false
+      },
+      {
         "name": "hat",
         "author": "Vibe Code",
         "origin": [
@@ -1621,6 +4241,106 @@
       {
         "name": "left_leg",
         "uuid": "53a21fcb-4993-501a-beb8-f5ac4763235d",
+        "children": []
+      },
+      {
+        "name": "forehead_growth",
+        "uuid": "f27258b0-2b22-580b-950b-c4ac556c4653",
+        "children": []
+      },
+      {
+        "name": "jaw_bone",
+        "uuid": "a1a9826a-8c70-50cf-bb29-9c8e08dca8f8",
+        "children": []
+      },
+      {
+        "name": "ear_infection",
+        "uuid": "340eba8a-45a7-557e-8167-aab826f61e42",
+        "children": []
+      },
+      {
+        "name": "top_lesion",
+        "uuid": "4187c34c-f7e6-5313-ae0b-594ef75dd741",
+        "children": []
+      },
+      {
+        "name": "rib_upper_left",
+        "uuid": "90293d84-11ed-5f07-bafc-9edc6f195388",
+        "children": []
+      },
+      {
+        "name": "rib_upper_right",
+        "uuid": "203c4ce6-608a-52c8-af15-426192307d36",
+        "children": []
+      },
+      {
+        "name": "rib_lower_left",
+        "uuid": "880ca796-1711-59b1-a5cd-1a159050d3a2",
+        "children": []
+      },
+      {
+        "name": "rib_lower_right",
+        "uuid": "145db2b2-c37f-5ac5-9218-78cc4ce868e3",
+        "children": []
+      },
+      {
+        "name": "chest_wound",
+        "uuid": "55febf47-dee1-5301-8099-6030c7022d15",
+        "children": []
+      },
+      {
+        "name": "spine_growth",
+        "uuid": "d03af246-1c79-5186-be25-cb0ec59d2e58",
+        "children": []
+      },
+      {
+        "name": "right_arm_wound",
+        "uuid": "958917c1-9095-564f-85b8-46b91e5c9ff5",
+        "children": []
+      },
+      {
+        "name": "right_bone_spike",
+        "uuid": "f88e67e9-1329-564b-a69e-7be4a06e8797",
+        "children": []
+      },
+      {
+        "name": "right_sleeve_strip",
+        "uuid": "fac44017-e334-5905-8ee1-858c95a871e1",
+        "children": []
+      },
+      {
+        "name": "left_arm_wound",
+        "uuid": "a1bf0861-e549-557f-bf6c-f824aed04a3a",
+        "children": []
+      },
+      {
+        "name": "left_bone_spike",
+        "uuid": "2ced767f-8f04-5d6c-aef8-9fc40d86f57b",
+        "children": []
+      },
+      {
+        "name": "left_sleeve_strip",
+        "uuid": "d2b5f2af-84ab-5306-9381-6cdfb40e5487",
+        "children": []
+      },
+      {
+        "name": "right_knee_wound",
+        "uuid": "9637aa51-2dee-5955-87ec-88b26f7207a4",
+        "children": []
+      },
+      {
+        "name": "right_shin_growth",
+        "uuid": "28ea38d5-2eaa-544c-91ca-8e6b7f8709df",
+        "children": []
+      },
+      {
+        "name": "left_knee_wound",
+        "uuid": "92adbece-9436-512f-ac91-25fc9ac542d8",
+        "children": []
+      },
+      {
+        "name": "left_shin_growth",
+        "uuid": "50ae415f-a64d-5a5a-b2c3-739323776618",
         "children": []
       },
       {
